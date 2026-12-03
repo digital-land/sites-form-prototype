@@ -13,7 +13,7 @@
     "@x-govuk/govuk-prototype-filters": "^2.2.1",
     "dotenv": "^17.4.2",
     "express-async-handler": "^1.2.0",
-    "govuk-frontend": "6.5.1",
-    "govuk-prototype-kit": "14.0.3"
+    "govuk-frontend": "6.6.0",
+    "govuk-prototype-kit": "14.0.4"
   }
 }
